@@ -1,0 +1,274 @@
+body {
+    margin: 0;
+    overflow-y: auto;
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: 100vh;
+
+}
+button {
+    background-color: #ffffff;
+    color: #0f172a;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 12px 24px;
+
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+
+    margin-top: 20px;
+}
+button {
+    transition: 0.3s;
+}
+button:hover {
+    transform: scale(1.1);
+    background-color: #ffd966;
+}
+#message {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 90%;  
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);   
+    }
+}
+#cat {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.3);
+    margin-top: 20px;
+}
+#message{
+    max-width: 700px;
+    margin-top: 30px;
+    min-height: 100vh;
+}
+.flowers {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width:100%;
+    height:100%;
+    animation: float 12s linear infinite;
+    pointer-events: none;
+    z-index: -1;
+}
+.flowers span {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background-image: url("babybreath.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: floatFlowers 11s linear infinite;
+}
+.flowers span:nth-child(1) {
+    left: 5%;
+    top: 100%;
+    animation-delay: 0s;
+}
+.flowers span:nth-child(2) {
+    left: 20%;
+    top: 120%;
+    animation-delay: 1s;
+}
+.flowers span:nth-child(3) {
+    left: 35%;
+    top: 140%;
+    animation-delay: 3s;
+}
+.flowers span:nth-child(4) {
+    left:50%;
+    top: 110%;
+    animation-delay: 1s;
+}
+.flowers span:nth-child(5) {
+    left: 65%;
+    top: 130%;
+    animation-delay: 5s;
+}
+.flowers span:nth-child(6) {
+    left: 80%;
+    top: 150%;
+    animation-delay: 3s;
+}
+.flowers span:nth-child(7) {
+    left: 90%;
+    top: 160%;
+    animation-delay: 2s;
+}
+.flowers span:nth-child(8) {
+    left: 45%;
+    top: 170%;
+    animation-delay: 8s;
+}
+@keyframes floatFlowers {
+    from {
+        transform: translateY(100vh)
+rotate(0deg);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.8;
+    }
+    80% {
+        opacity: 0.8;
+    }
+    to {
+        transform: translateY(-120vh)
+rotate(360deg);
+        opacity: 0;
+    }
+}
+h1 {
+    text-shadow: 0 0 20px
+rgba(255, 255, 255, .5);
+}
+@keyframes glow {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+#message h1 {
+    animation: glow 2s ease-in-out infinite;
+    text-shadow: 0 0 10px white, 0 0 20px white;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+    h1 {
+        font-size: 62px;
+        line-height: 1.2;
+    }
+    p {
+        font-size: 20px;
+        line-height: 1.6;
+    }
+    #message {
+        width: 100px;
+        font-size: 20px;
+    }
+    #cat {
+        width: 320px;
+        max-width: 90%;
+    }
+    .flowers span {
+        width: 100px;
+        height: 100px;
+    }
+    button {
+        font-size: 33px;
+        padding: 16px 32px;
+        border-radius: 15px;
+    }
+}
+#message {
+    position: relative;
+    top: 70px;
+}
+.gifts{
+    display: grid;
+    grid-template-columns: repeat(4, 90px);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    min-height: 60vh;
+}
+    
+.gift{
+    width: 70px;
+    height: 70px;
+    font-size:40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 18px;
+    background: transparent;
+    cursor: pointer;
+    transition: 0.25s;
+}        
+.gift:hover {
+    background: rgba(255, 192, 203, 0.2);
+    box-shadow: 0 0 20px rgba(255, 182, 193, 0.5);
+    transform: scale(1.15);
+}
+@keyframes wiggle {
+    0%,100% {transform: rotate(0deg); }
+    25% {transform: rotate(-8deg); }
+    75% {transform: rotate(8deg); }
+}
+.gift {
+    animation: wiggle 1s infinite;
+}
+#game {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 25px;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+.sparkle{
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: #ffd6f5;
+    border-radius: 50%;
+    pointer-events: none;
+    animation:sparkle .8s forwards;
+}
+@keyframes sparkle{
+    from{
+        opacity:1;
+        transform:scale(1)
+    }
+    to{
+        opacity:0;
+        transform:translateY(-20px) scale(2);
+    }
+}
+.disco {
+    animation: disco 0.4s infinite;
+}
+@keyframes club {
+    0% {box-shadow:0 0 150px red inset;}
+    25%{box-shadow:0 0 150px blue inset;}
+    50%{box-shadow:0 0 150px lime inset;}
+    75%{box-shadow:0 0 150px yellow inset;}
+    100%{box-shadow:0 0 150px purple inset;}
+}
+.disco{
+    animation:club .2s infinite;
+}

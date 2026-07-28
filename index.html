@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🌸😛Happy Birthday!!!!!!!!!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <meta name="viewport"
+    content="width=device-width,initial-scale=1.0">
+</head>
+<body>
+    <div id="intro">
+        <h1>Happy Birthday!!!!!</h1>
+        <p>I made something special for you.😛</p>
+        <p>One of these gifts has a surprise....🤫</p>
+        <button onclick="startGame()">🎁 Tap to continuee</button>
+    </div>
+    <div id="game" style="display:none;"> 
+        <h2>😺 Find the hidden cat!</h2>
+        <div class="gifts">
+            <button class="gift" onclick="checkGift(0)">🎁</button>
+            <button class="gift" onclick="checkGift(1)">🎁</button>
+            <button class="gift" onclick="checkGift(2)">🎁</button>
+            <button class="gift" onclick="checkGift(3)">🎁</button>
+            <button class="gift" onclick="checkGift(4)">🎁</button>
+            <button class="gift" onclick="checkGift(5)">🎁</button>
+            <button class="gift" onclick="checkGift(6)">🎁</button>
+            <button class="gift" onclick="checkGift(7)">🎁</button>
+        </div>
+    </div>
+    <div id="message" style="display:none;">
+        <h1> Haiiiii </h1>
+
+        <p>
+            Happy Birthday!!
+            I hope your day is filled with happiness, laughter and lots of cakee. wuwuwuwuwu
+        </p>
+         <img id="cat" src="cat.gif" width="300" alt="cat">
+         <p>
+            Hope this little website made you smile a little🤠
+         </p>
+        </div>
+        <script>
+        function showMessage() {
+            document.getElementById("intro").style.display = "none"
+            document.querySelector("#message").style.display = "block";
+            document.getElementById("giftsound").play();
+            document.getElementById("birthdaySong").play();
+
+            confetti({
+                particlecount: 180,
+                spread: 100,
+                origin: {y: 0.6}
+            });
+        }
+</script>
+<div class="flowers">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<audio id="giftsound"src="gift.mp3"></audio>
+<audio id="birthdaySong" src="song.mp3"></audio>
+<script src="script.js"></script>
+<div id="sparkles"></div>
+</body>
+</html>
